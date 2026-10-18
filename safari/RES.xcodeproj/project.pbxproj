@@ -232,10 +232,11 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/dist.sha",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -e\nsrc=\"$SRCROOT/../dist/safari\"\nif [ ! -f \"$src/manifest.json\" ]; then echo \"error: $src is missing; run 'yarn build-for-safari' first\" >&2; exit 1; fi\nrsync -a --delete \"$src/\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n";
+			shellScript = "set -e\nsrc=\"$SRCROOT/../dist/safari\"\nif [ ! -f \"$src/manifest.json\" ]; then echo \"error: $src is missing; run 'yarn build-for-safari' first\" >&2; exit 1; fi\nrsync -a --delete \"$src/\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n# Xcode does not know which files were copied; a declared stamp output makes it sign the bundle again when they changed\n(cd \"$src\" && find . -type f -exec shasum {} + | sort | shasum) > \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/dist.sha\"\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 

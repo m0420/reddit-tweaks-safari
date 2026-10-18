@@ -130,7 +130,17 @@ async function pageReady(driver) {
 		if (state === 'ready' || attempt === 29) break;
 		await sleep(1000);
 	}
-	await sleep(3000);
+	// Large pages keep being modified for a while; wait until the number of elements has stopped changing
+	const countElements = jsFile('document.getElementsByTagName("*").length');
+	let previous = -1;
+	let stable = 0;
+	for (const attempt of Array(40).keys()) {
+		const current = await driver.run(countElements);
+		stable = current === previous ? stable + 1 : 0;
+		previous = current;
+		if (stable >= 3 || attempt === 39) break;
+		await sleep(1000);
+	}
 }
 
 async function runScenario(driver, scenario, context) {
