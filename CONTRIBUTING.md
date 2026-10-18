@@ -1,5 +1,7 @@
 # Contributor guidelines
 
+> **Unofficial fork.** This repository is an independent Safari fork and is not affiliated with the Reddit Enhancement Suite project. Links below to /r/Enhancement, its wiki, and Discord refer to the upstream project, which does not support this fork.
+
 Thinking about contributing to RES? Awesome! We just ask that you follow a few simple guidelines:
 
 1. RES has grown quite large, so we have carefully chosen what features we should add to avoid maintenance burden and code bloat. If you're unsure if your feature would appeal to a wide audience, please post about it on [/r/Enhancement](https://www.reddit.com/r/Enhancement/).

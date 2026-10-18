@@ -1,18 +1,18 @@
 {
-  "title": "Reddit Enhancement Suite",
+  "title": "Reddit Tweaks for Safari (Unofficial)",
   "name": "reddit-enhancement-suite",
   "version": "5.24.11",
-  "description": "A suite of modules that enhance your Reddit browsing experience",
+  "description": "Unofficial Safari fork of a suite of modules that enhance your Reddit browsing experience",
   "author": "Reddit Enhancement Suite contributors",
   "license": "GPL-3.0",
   "private": true,
   "type": "module",
-  "homepage": "https://redditenhancementsuite.com",
+  "homepage": "https://github.com/m0420/reddit-tweaks-safari",
   "repository": {
     "type": "git",
-    "url": "https://github.com/honestbleeps/Reddit-Enhancement-Suite.git",
-    "username": "honestbleeps",
-    "repository": "Reddit-Enhancement-Suite"
+    "url": "https://github.com/m0420/reddit-tweaks-safari.git",
+    "username": "m0420",
+    "repository": "reddit-tweaks-safari"
   },
   "scripts": {
     "preinstall": "node -v",

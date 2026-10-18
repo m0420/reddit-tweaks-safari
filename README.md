@@ -1,36 +1,61 @@
-# Reddit Enhancement Suite
+# Reddit Tweaks for Safari (Unofficial)
 
-[![RES Pipeline](https://github.com/honestbleeps/Reddit-Enhancement-Suite/actions/workflows/pipeline.yml/badge.svg)](https://github.com/honestbleeps/Reddit-Enhancement-Suite/actions/workflows/pipeline.yml)
-[![Chat on Discord](https://img.shields.io/discord/681993947085799490?label=Discord)](https://discord.gg/UzkFNNa)
+> **This is an unofficial, independent fork.**
+> It is **not affiliated with, endorsed by, or supported by** the maintainers or contributors of Reddit Enhancement Suite ("RES"), Reddit, Inc., or Apple Inc.
+> Please do not report problems with this fork to the upstream project, its subreddits, or its Discord server. Use the issues of this repository instead.
 
-## [Please read this post before continuing.](https://www.reddit.com/r/RESAnnouncements/comments/sh83gx/announcement_life_of_reddit_enhancement_suite/)
+This project is a Safari web extension for **macOS 27 / Safari 27** for use on **old.reddit.com**. It is a port of the open-source code of [Reddit Enhancement Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) (upstream version 5.24.11, commit `4defffc1`), which has no Safari build. In line with the upstream maintainer's request, this fork uses a different name, and **no prebuilt binaries are distributed**; you build it yourself.
 
-Reddit Enhancement Suite (RES) is a suite of modules that enhances your Reddit browsing experience.
-For general documentation, visit the [Reddit Enhancement Suite Wiki](https://www.reddit.com/r/Enhancement/wiki/index).
+## What is different from upstream
 
-## Introduction
+- New `safari` build target (`build.js`, `safari/manifest.json`) and an Xcode project (`safari/RES.xcodeproj`) that wraps the built extension in a macOS app.
+- Adaptations to Safari's WebExtension implementation (all in `lib/environment` unless noted):
+  - `chrome.*` calls are made with their proper `this`, which Safari requires.
+  - `requestIdleCallback` polyfill (`lib/core/polyfills.js`).
+  - Downloads use a blob link instead of the unavailable `downloads` API.
+  - Safari has no `history` API: the "Visited" filter is disabled and visited-link lookups report "not visited".
+  - Silent OAuth is skipped (Safari hides background requests from `webRequest` and does not send cookies with them); the interactive popup flow is used.
+- Everything else is unchanged upstream code under the same license.
 
-Hi there! Thanks for checking out RES on GitHub. A few important notes:
+## Status and limitations
 
-1. RES is licensed under GPLv3, which means you're technically free to do whatever you wish in terms of redistribution as long as you maintain GPLv3 licensing. However, I ask out of courtesy that should you choose to release your own, separate distribution of RES, you please name it something else entirely. Unfortunately, I have run into problems in the past with people redistributing under the same name, and causing me tech support headaches.
+Checked by hand on macOS 27.0.1 / Safari 27.0.1: loading on old.reddit.com, shortcuts bar, settings console, dark mode, filters (NSFW and others, basic filter builder), inline image/video expansion, downloads.
 
-2. I ask that you please do not distribute your own binaries of RES (e.g. with bugfixes, etc). The version numbers in RES are important references for tech support so that we can replicate bugs that users report using the same version they are, and when you distribute your own - you run the risk of polluting/confusing that. In addition, if a user overwrites his/her extension with your distributed copy, it may not properly retain their RES settings/data depending on the developer ID used, etc.
+**Not tested:** backup/restore with Dropbox, Google Drive, and OneDrive; the account switcher with a second account; optional site permissions for third-party image hosts; the new Reddit design; Mac App Store or notarized distribution.
 
-I can't stop you from doing any of this. I'm just asking out of courtesy because I already spend a great deal of time providing tech support and chasing down bugs, and it's much harder when people think I'm the support guy for a separate branch of code.
+Things you should know:
 
-Thanks!
+- **Third-party services of the upstream project.** The backup providers' OAuth sign-in uses the redirect page `https://redditenhancementsuite.com/oauth` and the upstream project's OAuth client IDs. This fork does not control those services and they may change or stop working. The announcements module also reads the upstream project's subreddit.
+- Safari enables extensions per website and per profile: allow the extension on `reddit.com` in Safari Settings → Extensions.
+- old.reddit.com is only reachable when logged in.
+- The app icon is currently the upstream project's icon.
 
-Steve Sobel
-steve@honestbleeps.com
+## Building
 
-## Building and contributing
+Requirements: macOS 27, Xcode 27, Node.js 22, [yarn](https://yarnpkg.com/), an Apple developer team (a free personal team works for local use).
 
-See [CONTRIBUTING.md](/CONTRIBUTING.md).
+```sh
+yarn
+RES_SAFARI_TEAM=<your team id> yarn build-safari-app
+open dist/safari-app/Build/Products/Release/RES.app
+```
+
+Then enable the extension in Safari Settings → Extensions. See [DEPLOY.md](/DEPLOY.md#safari) for distribution notes and [CONTRIBUTING.md](/CONTRIBUTING.md) for the general build commands.
+
+## AI disclosure
+
+This section is a voluntary transparency statement. It is made in the spirit of the transparency goals of the EU AI Act (Regulation (EU) 2024/1689, cf. Art. 50). It does not claim that any obligation of that regulation applies to this project, nor legal conformity.
+
+- **AI-assisted parts:** The changes that make up this fork (Safari build target and manifest, Xcode project and container app, Safari-specific adaptations in `lib/`, `DEPLOY.md` section, and this README and other fork-specific documentation) were written by an AI coding assistant, [Claude Code](https://www.anthropic.com/claude-code) by Anthropic (model Claude Sonnet 5.5), working on the instructions of the repository owner ([@m0420](https://github.com/m0420)).
+- **Human involvement:** The repository owner directed the work, ran the resulting builds, and tested them by hand in Safari as listed under "Status and limitations". Not every code path was reviewed or tested.
+- **Not AI-generated:** The remaining code is the upstream project's code, written by its contributors before this fork. This fork does not know whether upstream contributors used AI tools.
+- **No AI in the product:** The extension contains no AI model, does not send data to AI services, and adds no data collection beyond upstream's.
+- **Warranty:** AI-generated code can contain mistakes. As stated in the license, the software is provided without warranty.
 
 ## License
 
-See [LICENSE](/LICENSE).
+[GNU GPLv3](/LICENSE). The original copyright and license notices are retained, and the changes of this fork are released under the same license. Upstream's contributors are credited in the [git history](https://github.com/honestbleeps/Reddit-Enhancement-Suite/graphs/contributors).
 
 ## Changelog
 
-See the [`changelog/`](/changelog) directory for individual versions or https://redditenhancementsuite.com/releases/ for all versions.
+The [`changelog/`](/changelog) directory contains the upstream project's changelog up to version 5.24.11. This fork does not maintain a separate changelog yet.

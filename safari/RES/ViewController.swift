@@ -9,7 +9,7 @@ import Cocoa
 import SafariServices
 import WebKit
 
-let extensionBundleIdentifier = "com.redditenhancementsuite.RES.Extension"
+let extensionBundleIdentifier = "com.m0420.reddit-tweaks-safari.Extension"
 
 class ViewController: NSViewController, WKNavigationDelegate, WKScriptMessageHandler {
 

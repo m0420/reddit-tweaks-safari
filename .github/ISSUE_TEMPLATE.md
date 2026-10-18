@@ -1,30 +1,16 @@
 <!--
-Is RES broken?       Visit https://www.reddit.com/r/RESissues
+This is an unofficial Safari fork. It is not affiliated with the Reddit Enhancement Suite project.
+Please do NOT report problems with this fork to /r/RESissues, /r/Enhancement or the upstream repository.
 
-Are you asking "how do I make RES do something"?     Visit https://www.reddit.com/r/Enhancement
-
-Are you requesting a feature for RES?       Visit https://www.reddit.com/r/Enhancement
-
-Are you reporting a security issue?      Visit https://www.reddit.com/message/compose?to=/r/Enhancement
-
-
-
-
-
-
-Other questions?    Visit https://www.reddit.com/r/Enhancement
+Security issues: use GitHub's private vulnerability reporting on this repository.
 -->
 
-- My browser (copy from https://www.whatismybrowser.com):
-- My RES version:
-- Am I in reddit beta (yes/no): 
+- macOS and Safari version:
+- Version of this extension (Safari Settings → Extensions):
+- Old or new Reddit design:
 
 *What's the problem?*
 
 
 
-*Are there any related posts in https://github.com/honestbleeps/Reddit-Enhancement-Suite/issues or /r/RESissues?*
-
-
-
-*What other browser extensions are installed?*
+*What other Safari extensions are installed?*

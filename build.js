@@ -72,8 +72,8 @@ const updatedURL /*: string */ = isBeta ?
 // link to the release listing page instead of a specific release page
 // so if someone goes from the previous version to a hotfix (e.g. 5.10.3 -> 5.12.1)
 // they see the big release notes for the minor release in addition to the changes in the hotfix
-	`https://redditenhancementsuite.com/releases/beta/#v${version}` :
-	`https://redditenhancementsuite.com/releases/#v${version}`;
+	`${packageInfo.homepage}/releases/tag/v${version}` :
+	`${packageInfo.homepage}/releases/tag/v${version}`;
 const homepageURL /*: string */ = packageInfo.homepage;
 // used for invalidating caches on each build (executed at build time)
 // production builds uses version number to keep the build reproducible

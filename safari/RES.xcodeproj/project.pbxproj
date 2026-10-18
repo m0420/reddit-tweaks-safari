@@ -412,7 +412,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "RES Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Enhancement Suite";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Tweaks for Safari";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -425,7 +425,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.redditenhancementsuite.RES.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m0420.reddit-tweaks-safari.Extension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -447,7 +447,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "RES Extension/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Enhancement Suite";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Tweaks for Safari";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -460,7 +460,7 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.redditenhancementsuite.RES.Extension;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m0420.reddit-tweaks-safari.Extension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -485,7 +485,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RES/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Enhancement Suite";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Tweaks for Safari";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -501,7 +501,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.redditenhancementsuite.RES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m0420.reddit-tweaks-safari;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -527,7 +527,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RES/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Enhancement Suite";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reddit Tweaks for Safari";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -543,7 +543,7 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.redditenhancementsuite.RES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.m0420.reddit-tweaks-safari;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
