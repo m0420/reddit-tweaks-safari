@@ -15,6 +15,9 @@ yarn-error.log*
 # Copied files
 /dist/
 
+# Xcode user state
+xcuserdata/
+
 /tests_output/
 /tests/selenium/opera-profile/
 /tests/selenium/opera-profile-patch/
