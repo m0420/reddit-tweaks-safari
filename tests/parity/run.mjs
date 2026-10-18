@@ -93,7 +93,9 @@ const scenarios = [
 	{ name: 'home', url: 'https://old.reddit.com/' },
 	{ name: 'subreddit', url: 'https://old.reddit.com/r/programming/' },
 	{ name: 'never-ending-reddit', url: 'https://old.reddit.com/r/programming/', steps: [scrollToEnd, scrollToEnd, scrollToEnd, scrollToEnd] },
-	{ name: 'comments', url: ctx => ctx.subreddit && ctx.subreddit.firstCommentsHref },
+	// The all-time top thread is as stable as a thread can be, so every browser ends up on the same comments page
+	{ name: 'top-of-all-time', url: 'https://old.reddit.com/r/programming/top/?t=all' },
+	{ name: 'comments', url: ctx => ctx['top-of-all-time'] && ctx['top-of-all-time'].firstCommentsHref },
 	{
 		name: 'settings-console',
 		url: 'https://old.reddit.com/r/programming/',
@@ -156,7 +158,7 @@ async function runBrowser(name, selected) {
 		process.stdout.write(`${name}: ${scenario.name} ... `);
 		try {
 			results[scenario.name] = await runScenario(driver, scenario, context);
-			context[scenario.name === 'subreddit' ? 'subreddit' : scenario.name] = results[scenario.name];
+			context[scenario.name] = results[scenario.name];
 			console.log(results[scenario.name].skipped ? `skipped (${results[scenario.name].skipped})` : 'done');
 		} catch (e) {
 			results[scenario.name] = { error: e.message };
@@ -200,6 +202,8 @@ function buildReport(firstName, first, secondName, second) {
 	for (const name of Object.keys({ ...first, ...second })) {
 		const [a, b] = [first[name], second[name]];
 		const broken = [a, b].map((r, i) => r && (r.error || r.skipped) && `${i ? secondName : firstName}: ${r.error || r.skipped}`).filter(Boolean);
+		// Reddit sends a logged-out browser to its login page; nothing can be compared there
+		[a, b].forEach((r, i) => { if (r && r.url && r.url.includes('/login/')) broken.push(`${i ? secondName : firstName}: redirected to the login page`); });
 		if (!a || !b || broken.length) {
 			failures++;
 			lines.push(`| ${name} | not compared | ${broken.join('; ') || 'missing'} |`);
