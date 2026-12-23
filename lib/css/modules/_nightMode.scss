@@ -7,6 +7,13 @@ $link-color: hsl(210, 50%, 70%);
 $title-link-color: hsl(0, 0%, 87%);
 $title-link-visited-color: hsl(0, 0%, 65%);
 
+// Native UI (scrollbars, checkboxes, radios, select popups, default form control colors) follows
+// the root color-scheme in WebKit; without it they stay light on the dark page.
+html.res-nightmode,
+html.res-d2x-nightmode {
+	color-scheme: dark;
+}
+
 .res-nightmode {
 	html#{&},
 	body,
