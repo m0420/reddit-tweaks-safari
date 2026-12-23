@@ -325,6 +325,7 @@ img {
 
 	.res-image-media {
 		user-select: none;
+		object-fit: contain; // no distortion when a set width meets max-height
 
 		@at-root .res-media-load-error#{&} {
 			content: '';
