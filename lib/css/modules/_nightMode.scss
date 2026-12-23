@@ -79,7 +79,7 @@ html.res-d2x-nightmode {
 	}
 
 	.drop-choices {
-		box-shadow: 4px 4px 4px rgba(0, 0, 0, .3);
+		box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.3);
 	}
 
 	.read-next .read-next-header,
@@ -108,7 +108,7 @@ html.res-d2x-nightmode {
 
 	.entry .morecomments .gray,
 	.markdownEditor .RESCharCounter {
-		color: rgba(221, 221, 221, .8);
+		color: rgba(221, 221, 221, 0.8);
 	}
 
 	#BigEditor .markdownEditor .RESMacroDropdownList li:hover a {
@@ -120,7 +120,7 @@ html.res-d2x-nightmode {
 	}
 
 	.sidecontentbox .content {
-		border-color: rgba(234, 234, 234, .1);
+		border-color: rgba(234, 234, 234, 0.1);
 	}
 
 	.RESUserTagImage::after {
@@ -269,7 +269,7 @@ html.res-d2x-nightmode {
 		background-color: transparent !important;
 
 		.nextprev {
-			opacity: .5;
+			opacity: 0.5;
 		}
 	}
 
@@ -395,11 +395,11 @@ html.res-d2x-nightmode {
 	}
 
 	.nextprev img:hover {
-		opacity: .85;
+		opacity: 0.85;
 	}
 
 	#ad-frame {
-		opacity: .8;
+		opacity: 0.8;
 	}
 
 	.comment.unread {
@@ -451,8 +451,8 @@ html.res-d2x-nightmode {
 	}
 
 	.create-reddit .title {
-		background-color: rgba(24, 24, 24, .2);
-		color: #8AD;
+		background-color: rgba(24, 24, 24, 0.2);
+		color: #8ad;
 	}
 
 	.linefield,
@@ -553,11 +553,6 @@ html.res-d2x-nightmode {
 
 	#srList tr:hover {
 		background-color: rgb(62, 62, 62);
-	}
-
-	#quickMessage textarea,
-	#quickMessage select {
-		background-color: #aaa;
 	}
 
 	#search input[type='text'] {
@@ -856,7 +851,7 @@ html.res-d2x-nightmode {
 
 	.voteWeight,
 	.nextprev img {
-		opacity: .7;
+		opacity: 0.7;
 	}
 
 	.searchfacets {
@@ -934,7 +929,7 @@ html.res-d2x-nightmode {
 
 	.listing-chooser li a,
 	.listing-chooser li.selected a {
-		color: #8AD;
+		color: #8ad;
 	}
 
 	.listing-chooser .intro {
@@ -1083,7 +1078,7 @@ html.res-d2x-nightmode {
 
 	.goldvertisement,
 	.goldvertisement .inner {
-		border-color: rgba(196, 180, 135, .5);
+		border-color: rgba(196, 180, 135, 0.5);
 	}
 
 	.goldvertisement .inner h2,
@@ -1131,7 +1126,7 @@ html.res-d2x-nightmode {
 	}
 
 	.guiders_arrow {
-		opacity: .5;
+		opacity: 0.5;
 	}
 
 	.white-field,
@@ -1225,7 +1220,7 @@ html.res-d2x-nightmode {
 	}
 
 	#modalOverlay.fadeIn {
-		background-color: rgba(0, 0, 0, .7);
+		background-color: rgba(0, 0, 0, 0.7);
 	}
 
 	#RESConsoleTopBar,
@@ -1281,7 +1276,7 @@ html.res-d2x-nightmode {
 	}
 
 	#moduleOptionsScrim {
-		background-color: rgba(34, 34, 34, .7);
+		background-color: rgba(34, 34, 34, 0.7);
 	}
 
 	.optionsTable th {
@@ -1302,7 +1297,7 @@ html.res-d2x-nightmode {
 		.toggleOn,
 		&.reverseToggleButton:not(.enabled) .toggleOff,
 		&.reverseToggleButton:not(.enabled) .toggleOn {
-			color: rgba(255, 255, 255, .8);
+			color: rgba(255, 255, 255, 0.8);
 			border-color: rgb(60, 60, 60);
 		}
 
@@ -1354,15 +1349,15 @@ html.res-d2x-nightmode {
 	}
 
 	.diff_sub {
-		background-color: rgba(240, 128, 128, .5);
+		background-color: rgba(240, 128, 128, 0.5);
 	}
 
 	.diff_add {
-		background-color: rgba(144, 238, 144, .4);
+		background-color: rgba(144, 238, 144, 0.4);
 	}
 
 	.diff_chg {
-		background-color: rgba(255, 255, 0, .4);
+		background-color: rgba(255, 255, 0, 0.4);
 	}
 
 	.hover-bubble.multi-selector .create-multi input[type='text'] {
@@ -1404,7 +1399,7 @@ html.res-d2x-nightmode {
 	}
 
 	.res-filterline {
-		background-color: rgba(38, 38, 38, .9);
+		background-color: rgba(38, 38, 38, 0.9);
 
 		&-filter {
 			border-bottom-color: #383838;
@@ -1439,7 +1434,7 @@ html.res-d2x-nightmode {
 
 	.res-commentNavToggle {
 		&-choices {
-			background-color: rgba(0, 0, 0, .9);
+			background-color: rgba(0, 0, 0, 0.9);
 			box-shadow: rgb(49, 49, 49) 1px 2px 4px;
 		}
 	}
@@ -1611,7 +1606,7 @@ html.res-d2x-nightmode {
 	}
 
 	.desktop-onboarding__col_sign-up_image {
-		opacity: .7;
+		opacity: 0.7;
 	}
 
 	.subreddit-picker,

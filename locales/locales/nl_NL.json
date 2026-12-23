@@ -91,10 +91,6 @@
         "message": "Store the last time you visited a subreddit in incognito/private mode.",
         "description": ""
     },
-    "keyboardNavRandomTitle": {
-        "message": "Willekeurig",
-        "description": ""
-    },
     "messageMenuUrl": {
         "message": "url",
         "description": ""
@@ -391,10 +387,6 @@
         "message": "Retro Unread Count",
         "description": ""
     },
-    "messageMenuUseQuickMessageDesc": {
-        "message": "Gebruik Quick Message pop-up bij het opstellen van een nieuw bericht.",
-        "description": ""
-    },
     "keyboardNavInboxNewTabTitle": {
         "message": "Inbox Nieuw Tabblad",
         "description": ""
@@ -463,10 +455,6 @@
         "message": "Preset tags to be shown when tagging a user.",
         "description": ""
     },
-    "subredditManagerLinkRandNSFWTitle": {
-        "message": "Link Rand NSFW",
-        "description": ""
-    },
     "subredditManagerLastUpdateTitle": {
         "message": "Last Update",
         "description": ""
@@ -481,10 +469,6 @@
     },
     "donateToRES": {
         "message": "donate to RES",
-        "description": ""
-    },
-    "quickMessageDefaultSubjectDesc": {
-        "message": "Tekst die automatisch in het onderwerpvak wordt ingevuld, tenzij het vak door de context automatisch wordt gevultd.",
         "description": ""
     },
     "newCommentCountMonitorPostsVisitedDesc": {
@@ -545,10 +529,6 @@
     },
     "keyboardNavFocusOnSearchBoxTitle": {
         "message": "Focus Op Zoekvak",
-        "description": ""
-    },
-    "subredditManagerLinkRandomDesc": {
-        "message": "Show \"RANDOM\" link in subreddit manager.",
         "description": ""
     },
     "userHighlightFriendColorTitle": {
@@ -739,10 +719,6 @@
         "message": "Reset Favicon On Leave",
         "description": ""
     },
-    "quickMessageSendAsTitle": {
-        "message": "Verzenden Als",
-        "description": ""
-    },
     "pageNavName": {
         "message": "Pagina Navigator",
         "description": ""
@@ -765,10 +741,6 @@
     },
     "commentHidePerDesc": {
         "message": "Slaat de status van verborgen reacties op over verschillende pagina's.",
-        "description": ""
-    },
-    "quickMessageDesc": {
-        "message": "Een pop-up dialoogvenster waarmee je gemakkelijk berichten kan sturen, waar dan ook op reddit. Berichten kunnen via het snel-bericht venster worden verstuurd door op control-enter of command-enter te drukken.",
         "description": ""
     },
     "keyboardNavLinkNewTabDesc": {
@@ -1003,10 +975,6 @@
         "message": "Kleur voor het highlighten van mods",
         "description": ""
     },
-    "quickMessageLinkToCurrentPageDesc": {
-        "message": "Begin automatisch met een link naar de huidige pagina in het bericht. (Als Quick Message vanaf de gerbuikersinfo popup werd geopend, wordt een link naar de huidige post of reactie gebruikt.)",
-        "description": ""
-    },
     "subredditInfoAddThisSubredditToDashboard": {
         "message": "Deze subreddit aan je dashboard toevoegen",
         "description": ""
@@ -1151,10 +1119,6 @@
         "message": "Toon voorvertoning voor het aanpassen van subreddit instellingen.",
         "description": ""
     },
-    "quickMessageHandleSideLinksTitle": {
-        "message": "Handle Side Links",
-        "description": ""
-    },
     "userTaggerAllUsers": {
         "message": "Alle gebruikers",
         "description": ""
@@ -1287,10 +1251,6 @@
         "message": "Automatische nachtmodus",
         "description": ""
     },
-    "noPartDisableCommentTextareaDesc": {
-        "message": "Reageren Uitschakelen",
-        "description": ""
-    },
     "nerReturnToPrevPageTitle": {
         "message": "Terug naar vorige pagina",
         "description": ""
@@ -1317,10 +1277,6 @@
     },
     "commentToolsDesc": {
         "message": "Voegt gereedschappen en sneltoetsen toe voor het schrijven van reacties, tekst posts, wiki pagina's en andere tekstbewerkingsvelden.",
-        "description": ""
-    },
-    "noPartName": {
-        "message": "Geen Deelname",
         "description": ""
     },
     "presetsDesc": {
@@ -1427,10 +1383,6 @@
         "message": "Which size of imgur images should be loaded?",
         "description": ""
     },
-    "quickMessageOpenQuickMessageDesc": {
-        "message": "Sneltoets om het snelbericht-dialoog te openen.",
-        "description": ""
-    },
     "nsfwSwitchToggleText": {
         "message": "nsfw filter",
         "description": ""
@@ -1461,10 +1413,6 @@
     },
     "commentToolsStrikeKeyTitle": {
         "message": "Strike Key",
-        "description": ""
-    },
-    "subredditManagerLinkMyRandomTitle": {
-        "message": "Link My Random",
         "description": ""
     },
     "multiredditNavbarHoverDelayDesc": {
@@ -1863,10 +1811,6 @@
         "message": "Flair",
         "description": ""
     },
-    "messageMenuUseQuickMessageTitle": {
-        "message": "Gebruik Quick Message",
-        "description": ""
-    },
     "selectedEntrySelectLastThingOnLoadTitle": {
         "message": "Selecteer Laatste Item Bij Laden",
         "description": ""
@@ -2059,10 +2003,6 @@
         "message": "/hot",
         "description": ""
     },
-    "quickMessageHandleContentLinksDesc": {
-        "message": "Open the quick message dialog when clicking on reddit.com/message/compose links in comments, selftext, or wiki pages.",
-        "description": ""
-    },
     "orangeredUpdateCurrentTabDesc": {
         "message": "Update mail buttons on current tab when RES checks for orangereds.",
         "description": ""
@@ -2173,10 +2113,6 @@
     },
     "styleTweaksHighlightEditedTimeDesc": {
         "message": "Bewerkingstijdstempels dikgedrukt weergeven (b.v. \"laatst 50 minuten geleden bewerkt\").",
-        "description": ""
-    },
-    "noPartDesc": {
-        "message": "Helps discourage brigading and helps you avoid getting banned, by warning against voting or commenting when following \"No Participation\" (np) links, and by providing options to prevent you from accidentally participating.\n\n[Find out more about \"No Participation\".](/r/NoParticipation/wiki/intro)",
         "description": ""
     },
     "keyboardNavProfileViewTitle": {
@@ -2611,10 +2547,6 @@
         "message": "Show \"SAVED\" link in subreddit manager.",
         "description": ""
     },
-    "noPartEvenIfSubscriberDesc": {
-        "message": "Schakel NP-modus in subreddits waar je bent geabboneerd.",
-        "description": ""
-    },
     "commentToolsQuoteKeyDesc": {
         "message": "Sneltoets om tekst te citeren.",
         "description": ""
@@ -2633,10 +2565,6 @@
     },
     "imgurPreferResAlbumsTitle": {
         "message": "RES Albums Voorkeur Geven",
-        "description": ""
-    },
-    "userInfoUseQuickMessageTitle": {
-        "message": "Snel Bericht Gebruiken",
         "description": ""
     },
     "tableToolsSortTitle": {
@@ -2867,10 +2795,6 @@
         "message": "Één Thread Omhoog",
         "description": ""
     },
-    "quickMessageHandleContentLinksTitle": {
-        "message": "Handle Content Links",
-        "description": ""
-    },
     "styleTweaksPostTitleCapitalizationTitle": {
         "message": "Posttitel Hoofdletters",
         "description": ""
@@ -3093,10 +3017,6 @@
     },
     "showKarmaUseCommasDesc": {
         "message": "Gebruik een punt voor grote karmagetallen.",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsTitle": {
-        "message": "Stemknoppen Uitschakelen",
         "description": ""
     },
     "commentToolsLinkKeyDesc": {
@@ -3679,10 +3599,6 @@
         "message": "First Comment Color",
         "description": ""
     },
-    "quickMessageDefaultSubjectTitle": {
-        "message": "Standaard Onderwerp",
-        "description": ""
-    },
     "betteRedditFixHideLinksDesc": {
         "message": "Verandert \"verbergen\" links in \"tonen\" als de post verborgen is.",
         "description": ""
@@ -3931,10 +3847,6 @@
         "message": "Volledige Link Flair Tonen",
         "description": ""
     },
-    "quickMessageOpenQuickMessageTitle": {
-        "message": "Snel Bericht Openen",
-        "description": ""
-    },
     "pageNavToTopTitle": {
         "message": "Naar boven",
         "description": ""
@@ -4027,10 +3939,6 @@
         "message": "Opdrachtregel om Reddit te navigeren, RES instellingen te veranderen en voor het debuggen van RES.",
         "description": ""
     },
-    "quickMessageHandleSideLinksDesc": {
-        "message": "Open the quick message dialog when clicking on reddit.com/message/compose links in the sidebar. (e.g. \"message the moderators\")",
-        "description": ""
-    },
     "keyboardNavPreviousGalleryImageDesc": {
         "message": "Ga naar het vorige beeld in een inline gallerij.",
         "description": ""
@@ -4071,10 +3979,6 @@
         "message": "Laat de datum in jouw lokale tijdszone zien wanneer je over een relatieve datum beweegt.",
         "description": ""
     },
-    "noPartEscapeNPTitle": {
-        "message": "NP Verlaten",
-        "description": ""
-    },
     "redditUserInfoDesc": {
         "message": "Reddits new native hover tooltip for users.",
         "description": ""
@@ -4085,10 +3989,6 @@
     },
     "searchHelperDefaultSearchTabDesc": {
         "message": "Het tabblad dat wordt opengevouwen wanneer je een zoekt.",
-        "description": ""
-    },
-    "userInfoGildCommentsDesc": {
-        "message": "Staat je toe gold te geven door \"geef gold\" te klikken in de informatie die toont als je over een reactie muist.",
         "description": ""
     },
     "backupAndRestoreProvidersFile": {
@@ -4241,10 +4141,6 @@
     },
     "betteRedditCommentCollapseInInboxDesc": {
         "message": "Toon de [-] 'samenvouwen' knop in de inbox.",
-        "description": ""
-    },
-    "noPartEvenIfSubscriberTitle": {
-        "message": "Zelfs als geabboneerd",
         "description": ""
     },
     "menuGearIconClickActionToggleMenu": {
@@ -4679,10 +4575,6 @@
         "message": "Pas de leesbaarheid van reacties aan.",
         "description": ""
     },
-    "keyboardNavRandomDesc": {
-        "message": "Ga naar willekeurige subreddit.",
-        "description": ""
-    },
     "voteEnhancementsInterpolateScoreColorDesc": {
         "message": "Smoothly blend link and comment score colors when the score is between two thresholds.",
         "description": ""
@@ -4771,10 +4663,6 @@
         "message": "RES Notificaties",
         "description": ""
     },
-    "subredditManagerLinkMyRandomDesc": {
-        "message": "Show \"MYRANDOM\" link in subreddit manager (reddit gold only).",
-        "description": ""
-    },
     "userInfoHighlightButtonTitle": {
         "message": "Knop highlighten",
         "description": ""
@@ -4785,10 +4673,6 @@
     },
     "backupAndRestoreFoundBackup": {
         "message": "Found new automatic backup from $1.",
-        "description": ""
-    },
-    "subredditManagerLinkRandNSFWDesc": {
-        "message": "Show \"RANDNSFW\" link in subreddit manager.",
         "description": ""
     },
     "styleTweaksSubredditStyleCheckboxTitle": {
@@ -4853,10 +4737,6 @@
     },
     "nerShowServerInfoDesc": {
         "message": "Toon de π server / debugdetails naast de zwevende Eindeloos Reddit hulpmiddelen.",
-        "description": ""
-    },
-    "noPartDisableCommentTextareaTitle": {
-        "message": "Reactie Tekstvak Uitschakelen",
         "description": ""
     },
     "tableToolsSortDesc": {
@@ -5031,10 +4911,6 @@
         "message": "Controleer aantal reacties en bewerkingsdata van posts die je in de privé-broswenmodus hebt bezocht.",
         "description": ""
     },
-    "subredditManagerLinkRandomTitle": {
-        "message": "Link Random",
-        "description": ""
-    },
     "accountSwitcherAccountSwitchError": {
         "message": "Could not switch accounts. Reddit may be under heavy load. Please try again in a few moments.",
         "description": ""
@@ -5065,10 +4941,6 @@
     },
     "RESTipsNewFeatureTipsTitle": {
         "message": "Nieuw Hulpmiddel Tips",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsDesc": {
-        "message": "Hide vote buttons. If you have already visited the page and voted, your prior votes will still be visible.",
         "description": ""
     },
     "commentStyleContinuityDesc": {
@@ -5233,14 +5105,6 @@
     },
     "modhelperDesc": {
         "message": "Hulp voor moderatoren, door middel van tips, om goed om te gaan met RES.",
-        "description": ""
-    },
-    "quickMessageName": {
-        "message": "Snel Bericht",
-        "description": ""
-    },
-    "noPartEscapeNPDesc": {
-        "message": "NP-modus uitschakelen als je een NP-pagina verlaat.",
         "description": ""
     },
     "penaltyBoxSuspendFeaturesUndoButton": {
@@ -5435,16 +5299,8 @@
         "message": "Nieuwe Modmail Verbergen",
         "description": ""
     },
-    "userInfoUseQuickMessageDesc": {
-        "message": "Opent het Quick Message dialoog als je op \"bericht zenden\" klikt in de hover-info, in plaats van direct naar de reddit berichtpagina te gaan.",
-        "description": ""
-    },
     "commentToolsCtrolEnterSubmitsPostsTitle": {
         "message": "Ctrl+Enter Zendt Posts",
-        "description": ""
-    },
-    "userInfoGildCommentsTitle": {
-        "message": "Reacties gulden",
         "description": ""
     },
     "subredditInfoHoverDelayTitle": {
@@ -5635,14 +5491,6 @@
         "message": "Link Friends",
         "description": ""
     },
-    "quickMessageSendAsDesc": {
-        "message": "The default user or subreddit to select when the \"from\" field is unspecified.\nReverts to the current user if the selected option can't be used (i.e. you aren't a moderator of the current subreddit).",
-        "description": ""
-    },
-    "userInfoGiftRedditGold": {
-        "message": "Reddit gold geven",
-        "description": ""
-    },
     "troubleshooterDesc": {
         "message": "Resolve common problems and clean/clear unwanted settings data.\n\nYour first line of defence against browser crashes/updates, or potential issues with RES, is a frequent backup.\n\nSee [here](/r/Enhancement/wiki/backing_up_res_settings) for details on backing up your RES settings.",
         "description": ""
@@ -5789,10 +5637,6 @@
     },
     "keyboardNavInboxTitle": {
         "message": "Inbox",
-        "description": ""
-    },
-    "quickMessageLinkToCurrentPageTitle": {
-        "message": "Link Naar Huidige Pagina",
         "description": ""
     },
     "userInfoUnhighlight": {

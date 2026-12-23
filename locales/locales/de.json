@@ -91,10 +91,6 @@
         "message": "Store the last time you visited a subreddit in incognito/private mode.",
         "description": ""
     },
-    "keyboardNavRandomTitle": {
-        "message": "Zufällig",
-        "description": ""
-    },
     "messageMenuUrl": {
         "message": "url",
         "description": ""
@@ -391,10 +387,6 @@
         "message": "Ungelesene Anzahl im Retro-Stil",
         "description": ""
     },
-    "messageMenuUseQuickMessageDesc": {
-        "message": "Use Quick Message pop-up when composing a new message.",
-        "description": ""
-    },
     "keyboardNavInboxNewTabTitle": {
         "message": "Posteingang Neuer Tab",
         "description": ""
@@ -463,10 +455,6 @@
         "message": "Preset tags to be shown when tagging a user.",
         "description": ""
     },
-    "subredditManagerLinkRandNSFWTitle": {
-        "message": "Link Rand NSFW",
-        "description": ""
-    },
     "subredditManagerLastUpdateTitle": {
         "message": "Last Update",
         "description": ""
@@ -481,10 +469,6 @@
     },
     "donateToRES": {
         "message": "donate to RES",
-        "description": ""
-    },
-    "quickMessageDefaultSubjectDesc": {
-        "message": "Text, der automatisch in das Betreff-Feld eingefügt wird, außer wenn es durch den Kontext automatisch ausgefüllt wird.",
         "description": ""
     },
     "newCommentCountMonitorPostsVisitedDesc": {
@@ -545,10 +529,6 @@
     },
     "keyboardNavFocusOnSearchBoxTitle": {
         "message": "Focus on Search Box",
-        "description": ""
-    },
-    "subredditManagerLinkRandomDesc": {
-        "message": "Show \"RANDOM\" link in subreddit manager.",
         "description": ""
     },
     "userHighlightFriendColorTitle": {
@@ -739,10 +719,6 @@
         "message": "Setze Favicon beim Verlassen zurück",
         "description": ""
     },
-    "quickMessageSendAsTitle": {
-        "message": "Senden als",
-        "description": ""
-    },
     "pageNavName": {
         "message": "Seitennavigator",
         "description": ""
@@ -765,10 +741,6 @@
     },
     "commentHidePerDesc": {
         "message": "Speichert den Zustand versteckter Kommentare für alle Seitenaufrufe.",
-        "description": ""
-    },
-    "quickMessageDesc": {
-        "message": "Ein Pop-Up-Dialog, der dir erlaubt Nachrichten von überall auf Reddit zu verschicken. Nachrichten können per Strg-Enter oder Command-Enter aus dem Schnellnachricht-Dialog verschickt werden.",
         "description": ""
     },
     "keyboardNavLinkNewTabDesc": {
@@ -1003,10 +975,6 @@
         "message": "Color to use to highlight Mods.",
         "description": ""
     },
-    "quickMessageLinkToCurrentPageDesc": {
-        "message": "Automatically start with a link to the current page in the message body (or, if opened from the user info popup, a link to the current post or comment).",
-        "description": ""
-    },
     "subredditInfoAddThisSubredditToDashboard": {
         "message": "Füge diesen Subreddit zu ihrem Dashboard hinzu",
         "description": ""
@@ -1151,10 +1119,6 @@
         "message": "Voransicht beim Bearbeiten der Subreddit-Einstellungen anzeigen.",
         "description": ""
     },
-    "quickMessageHandleSideLinksTitle": {
-        "message": "Handle Side Links",
-        "description": ""
-    },
     "userTaggerAllUsers": {
         "message": "Alle Nutzer",
         "description": ""
@@ -1287,10 +1251,6 @@
         "message": "Automatischer Nachtmodus",
         "description": ""
     },
-    "noPartDisableCommentTextareaDesc": {
-        "message": "Kommentieren deaktivieren.",
-        "description": ""
-    },
     "nerReturnToPrevPageTitle": {
         "message": "Zur vorherigen Seite zurückkehren",
         "description": ""
@@ -1317,10 +1277,6 @@
     },
     "commentToolsDesc": {
         "message": "Stellt Werkzeuge und Tastenkürzel zum Verfassen von Kommentaren, Textbeiträgen, Wiki-Seiten und anderen markdown Textbereichen zur Verfügung.",
-        "description": ""
-    },
-    "noPartName": {
-        "message": "Keine Beteiligung",
         "description": ""
     },
     "presetsDesc": {
@@ -1427,10 +1383,6 @@
         "message": "Which size of imgur images should be loaded?",
         "description": ""
     },
-    "quickMessageOpenQuickMessageDesc": {
-        "message": "Keyboard shortcut to open the quick message dialog.",
-        "description": ""
-    },
     "nsfwSwitchToggleText": {
         "message": "nsfw filter",
         "description": ""
@@ -1461,10 +1413,6 @@
     },
     "commentToolsStrikeKeyTitle": {
         "message": "Durchgestrichen-Schalter",
-        "description": ""
-    },
-    "subredditManagerLinkMyRandomTitle": {
-        "message": "Link My Random",
         "description": ""
     },
     "multiredditNavbarHoverDelayDesc": {
@@ -1863,10 +1811,6 @@
         "message": "Flair",
         "description": ""
     },
-    "messageMenuUseQuickMessageTitle": {
-        "message": "Benutze Schnellnachricht",
-        "description": ""
-    },
     "selectedEntrySelectLastThingOnLoadTitle": {
         "message": "Select Last Thing On Load",
         "description": ""
@@ -2059,10 +2003,6 @@
         "message": "/hot",
         "description": ""
     },
-    "quickMessageHandleContentLinksDesc": {
-        "message": "Open the quick message dialog when clicking on reddit.com/message/compose links in comments, selftext, or wiki pages.",
-        "description": ""
-    },
     "orangeredUpdateCurrentTabDesc": {
         "message": "Update mail buttons on current tab when RES checks for orangereds.",
         "description": ""
@@ -2173,10 +2113,6 @@
     },
     "styleTweaksHighlightEditedTimeDesc": {
         "message": "Make edited timestamps bold (e.g. \"last edited 50 minutes ago\").",
-        "description": ""
-    },
-    "noPartDesc": {
-        "message": "Helps discourage brigading and helps you avoid getting banned, by warning against voting or commenting when following \"No Participation\" (np) links, and by providing options to prevent you from accidentally participating.\n\n[Find out more about \"No Participation\".](/r/NoParticipation/wiki/intro)",
         "description": ""
     },
     "keyboardNavProfileViewTitle": {
@@ -2611,10 +2547,6 @@
         "message": "Show \"SAVED\" link in subreddit manager.",
         "description": ""
     },
-    "noPartEvenIfSubscriberDesc": {
-        "message": "Enable NP mode in subreddits where you're a subscriber.",
-        "description": ""
-    },
     "commentToolsQuoteKeyDesc": {
         "message": "Tastenkürzel, um Text zu zitieren.",
         "description": ""
@@ -2633,10 +2565,6 @@
     },
     "imgurPreferResAlbumsTitle": {
         "message": "RES Alben bevorzugen",
-        "description": ""
-    },
-    "userInfoUseQuickMessageTitle": {
-        "message": "Use Quick Message",
         "description": ""
     },
     "tableToolsSortTitle": {
@@ -2867,10 +2795,6 @@
         "message": "Thread aufwärts bewegen",
         "description": ""
     },
-    "quickMessageHandleContentLinksTitle": {
-        "message": "Handle Content Links",
-        "description": ""
-    },
     "styleTweaksPostTitleCapitalizationTitle": {
         "message": "Post Title Capitalization",
         "description": ""
@@ -3093,10 +3017,6 @@
     },
     "showKarmaUseCommasDesc": {
         "message": "Verwende Kommas für große Karma-Anzahlen.",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsTitle": {
-        "message": "Abstimmungs-Buttons deaktivieren",
         "description": ""
     },
     "commentToolsLinkKeyDesc": {
@@ -3679,10 +3599,6 @@
         "message": "First Comment Color",
         "description": ""
     },
-    "quickMessageDefaultSubjectTitle": {
-        "message": "Standard Betreff",
-        "description": ""
-    },
     "betteRedditFixHideLinksDesc": {
         "message": "Ändert die Beschriftung von \"verstecken\" Links, auf \"verstecken\" oder \"anzeigen\", je nachdem ob sie versteckt sind oder nicht.",
         "description": ""
@@ -3931,10 +3847,6 @@
         "message": "Show Full Link Flair",
         "description": ""
     },
-    "quickMessageOpenQuickMessageTitle": {
-        "message": "Open Quick Message",
-        "description": ""
-    },
     "pageNavToTopTitle": {
         "message": "Nach oben",
         "description": ""
@@ -4027,10 +3939,6 @@
         "message": "Kommandozeile zur Navigation in Reddit, zum Verändern von RES-Einstellungen und zur Fehlersuche in RES.",
         "description": ""
     },
-    "quickMessageHandleSideLinksDesc": {
-        "message": "Open the quick message dialog when clicking on reddit.com/message/compose links in the sidebar. (e.g. \"message the moderators\")",
-        "description": ""
-    },
     "keyboardNavPreviousGalleryImageDesc": {
         "message": "Vorheriges Bild in der Inline-Galerie anzeigen.",
         "description": ""
@@ -4071,10 +3979,6 @@
         "message": "Zeigt Daten in deiner lokalen Zeitzone, wenn die Maus auf einem relativen Datum verweilt.",
         "description": ""
     },
-    "noPartEscapeNPTitle": {
-        "message": "Escape NP",
-        "description": ""
-    },
     "redditUserInfoDesc": {
         "message": "Reddits new native hover tooltip for users.",
         "description": ""
@@ -4085,10 +3989,6 @@
     },
     "searchHelperDefaultSearchTabDesc": {
         "message": "The tab that will be expanded each time you search.",
-        "description": ""
-    },
-    "userInfoGildCommentsDesc": {
-        "message": "When clicking the \"give gold\" button on the user hover info on a comment, give gold to the comment.",
         "description": ""
     },
     "backupAndRestoreProvidersFile": {
@@ -4241,10 +4141,6 @@
     },
     "betteRedditCommentCollapseInInboxDesc": {
         "message": "Zeige den [-] Verkleinern-Knopf im Posteingang.",
-        "description": ""
-    },
-    "noPartEvenIfSubscriberTitle": {
-        "message": "Even If Subscriber",
         "description": ""
     },
     "menuGearIconClickActionToggleMenu": {
@@ -4679,10 +4575,6 @@
         "message": "Fügt Kommentaren Verbesserungen zur Lesbarkeit hinzu.",
         "description": ""
     },
-    "keyboardNavRandomDesc": {
-        "message": "Gehe zu einem zufälligen Subreddit.",
-        "description": ""
-    },
     "voteEnhancementsInterpolateScoreColorDesc": {
         "message": "Smoothly blend link and comment score colors when the score is between two thresholds.",
         "description": ""
@@ -4771,10 +4663,6 @@
         "message": "RES Benachrichtigungen",
         "description": ""
     },
-    "subredditManagerLinkMyRandomDesc": {
-        "message": "Show \"MYRANDOM\" link in subreddit manager (reddit gold only).",
-        "description": ""
-    },
     "userInfoHighlightButtonTitle": {
         "message": "Highlight Button",
         "description": ""
@@ -4785,10 +4673,6 @@
     },
     "backupAndRestoreFoundBackup": {
         "message": "Found new automatic backup from $1.",
-        "description": ""
-    },
-    "subredditManagerLinkRandNSFWDesc": {
-        "message": "Show \"RANDNSFW\" link in subreddit manager.",
         "description": ""
     },
     "styleTweaksSubredditStyleCheckboxTitle": {
@@ -4853,10 +4737,6 @@
     },
     "nerShowServerInfoDesc": {
         "message": "Show the π server / debug details next to the floating Never-Ending Reddit tools.",
-        "description": ""
-    },
-    "noPartDisableCommentTextareaTitle": {
-        "message": "Kommentar-Textbox deaktivieren",
         "description": ""
     },
     "tableToolsSortDesc": {
@@ -5031,10 +4911,6 @@
         "message": "Monitor the number of comments and edit dates of posts you have visited while browsing in incognito/private mode.",
         "description": ""
     },
-    "subredditManagerLinkRandomTitle": {
-        "message": "Link Random",
-        "description": ""
-    },
     "accountSwitcherAccountSwitchError": {
         "message": "Konnte Benutzer nicht wechseln. Reddit ist zur Zeit möglicherweise ausgelastet. Bitte versuche es in ein paar Momenten noch mal.",
         "description": ""
@@ -5065,10 +4941,6 @@
     },
     "RESTipsNewFeatureTipsTitle": {
         "message": "New Feature Tips",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsDesc": {
-        "message": "Hide vote buttons. If you have already visited the page and voted, your prior votes will still be visible.",
         "description": ""
     },
     "commentStyleContinuityDesc": {
@@ -5233,14 +5105,6 @@
     },
     "modhelperDesc": {
         "message": "Hilft Moderatoren mit Tips und Tricks, um mit RES zusammenzuarbeiten.",
-        "description": ""
-    },
-    "quickMessageName": {
-        "message": "Schnellnachricht",
-        "description": ""
-    },
-    "noPartEscapeNPDesc": {
-        "message": "Remove np mode when leaving a No-Participation page.",
         "description": ""
     },
     "penaltyBoxSuspendFeaturesUndoButton": {
@@ -5435,16 +5299,8 @@
         "message": "Hide New Mod Mail",
         "description": ""
     },
-    "userInfoUseQuickMessageDesc": {
-        "message": "Open the quick message dialog when clicking on the \"send message\" button in hover info, instead of going straight to reddit's message page.",
-        "description": ""
-    },
     "commentToolsCtrolEnterSubmitsPostsTitle": {
         "message": "Ctrl+Enter reicht Posts ein",
-        "description": ""
-    },
-    "userInfoGildCommentsTitle": {
-        "message": "Gild Comments",
         "description": ""
     },
     "subredditInfoHoverDelayTitle": {
@@ -5635,14 +5491,6 @@
         "message": "Link Friends",
         "description": ""
     },
-    "quickMessageSendAsDesc": {
-        "message": "The default user or subreddit to select when the \"from\" field is unspecified.\nReverts to the current user if the selected option can't be used (i.e. you aren't a moderator of the current subreddit).",
-        "description": ""
-    },
-    "userInfoGiftRedditGold": {
-        "message": "Reddit Gold schenken",
-        "description": ""
-    },
     "troubleshooterDesc": {
         "message": "Resolve common problems and clean/clear unwanted settings data.\n\nYour first line of defence against browser crashes/updates, or potential issues with RES, is a frequent backup.\n\nSee [here](/r/Enhancement/wiki/backing_up_res_settings) for details on backing up your RES settings.",
         "description": ""
@@ -5789,10 +5637,6 @@
     },
     "keyboardNavInboxTitle": {
         "message": "Posteingang",
-        "description": ""
-    },
-    "quickMessageLinkToCurrentPageTitle": {
-        "message": "Link To Current Page",
         "description": ""
     },
     "userInfoUnhighlight": {

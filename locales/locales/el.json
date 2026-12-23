@@ -91,10 +91,6 @@
         "message": "Store the last time you visited a subreddit in incognito/private mode.",
         "description": ""
     },
-    "keyboardNavRandomTitle": {
-        "message": "Τυχαίο",
-        "description": ""
-    },
     "messageMenuUrl": {
         "message": "url",
         "description": ""
@@ -391,10 +387,6 @@
         "message": "Ρετρό Σύνολο Μη Αναγνωσμένων  ",
         "description": ""
     },
-    "messageMenuUseQuickMessageDesc": {
-        "message": "Χρησιμοποίησε το αναδυόμενο Γρήγορο Μήνυμα όταν συντάσσεις νέο μήνυμα.",
-        "description": ""
-    },
     "keyboardNavInboxNewTabTitle": {
         "message": "Εισερχόμενα σε Νέα Καρτέλα",
         "description": ""
@@ -463,10 +455,6 @@
         "message": "Preset tags to be shown when tagging a user.",
         "description": ""
     },
-    "subredditManagerLinkRandNSFWTitle": {
-        "message": "Link Rand NSFW",
-        "description": ""
-    },
     "subredditManagerLastUpdateTitle": {
         "message": "Last Update",
         "description": ""
@@ -481,10 +469,6 @@
     },
     "donateToRES": {
         "message": "donate to RES",
-        "description": ""
-    },
-    "quickMessageDefaultSubjectDesc": {
-        "message": "Το κείμενο που εισάγεται αυτόματα στο πεδίο θέματος, εκτός αν συμπληρώνεται αυτόματα από το πλαίσιο.",
         "description": ""
     },
     "newCommentCountMonitorPostsVisitedDesc": {
@@ -545,10 +529,6 @@
     },
     "keyboardNavFocusOnSearchBoxTitle": {
         "message": "Focus on Search Box",
-        "description": ""
-    },
-    "subredditManagerLinkRandomDesc": {
-        "message": "Show \"RANDOM\" link in subreddit manager.",
         "description": ""
     },
     "userHighlightFriendColorTitle": {
@@ -739,10 +719,6 @@
         "message": "Επαναφορά του Εικονιδίου Αγαπημένου Κατά την Απαχώρηση",
         "description": ""
     },
-    "quickMessageSendAsTitle": {
-        "message": "Αποστολή Ως",
-        "description": ""
-    },
     "pageNavName": {
         "message": "Περιηγητής Σελίδων",
         "description": ""
@@ -765,10 +741,6 @@
     },
     "commentHidePerDesc": {
         "message": "Αποθηκεύει την κατάσταση των κρυμμένων σχολίων μεταξύ διαφορετικών προβολών της σελίδας.",
-        "description": ""
-    },
-    "quickMessageDesc": {
-        "message": "Ένα αναδυόμενο στοιχείο διαλόγου που σου επιτρέπει να στέλνεις μηνύματα από οπουδήποτε στο reddit. Τα μηνύματα μπορεί να αποσταλούν από το στοιχείο διαλόγου αυτό πατώντας control-enter ή command-enter.",
         "description": ""
     },
     "keyboardNavLinkNewTabDesc": {
@@ -1003,10 +975,6 @@
         "message": "Color to use to highlight Mods.",
         "description": ""
     },
-    "quickMessageLinkToCurrentPageDesc": {
-        "message": "Αυτόματη έναρξη με έναν σύνδεσμο στην παρούσα σελίδα στο περιεχόμενο του μηνύματος (ή, αν έχει ανοιχτεί από το αναδυόμενο των πληροφοριών χρήστη, έναν σύνδεσμο προς την παρούσα ανάρτηση ή σχόλιο).",
-        "description": ""
-    },
     "subredditInfoAddThisSubredditToDashboard": {
         "message": "Πρόσθεσε αυτό το υποreddit στον πίνακα εργαλείων",
         "description": ""
@@ -1151,10 +1119,6 @@
         "message": "Εμφανίζει την προεπισκόπηση για την επεξεργασία των ρυθμίσεων υποreddit.",
         "description": ""
     },
-    "quickMessageHandleSideLinksTitle": {
-        "message": "Handle Side Links",
-        "description": ""
-    },
     "userTaggerAllUsers": {
         "message": "όλοι οι χρήστες",
         "description": ""
@@ -1287,10 +1251,6 @@
         "message": "Αυτόματη Νυχτερινή Λειτουργία",
         "description": ""
     },
-    "noPartDisableCommentTextareaDesc": {
-        "message": "Απενεργοποίηση της δυνατότητας συγγραφής σχολίων",
-        "description": ""
-    },
     "nerReturnToPrevPageTitle": {
         "message": "Επιστροφή στην προηγούμενη σελίδα",
         "description": ""
@@ -1317,10 +1277,6 @@
     },
     "commentToolsDesc": {
         "message": "Παρέχει εργαλεία και συντομεύσεις για να συνθέτεις σχόλια, αναρτήσεις κειμένου, σελίδες wiki και άλλες περιοχές κειμένου markdown.",
-        "description": ""
-    },
-    "noPartName": {
-        "message": "Απαγόρευση Συμμετοχής",
         "description": ""
     },
     "presetsDesc": {
@@ -1427,10 +1383,6 @@
         "message": "Which size of imgur images should be loaded?",
         "description": ""
     },
-    "quickMessageOpenQuickMessageDesc": {
-        "message": "Συντόμευση πληκτρολογίου που ανοίγει το παράθυρο γρήγορου μηνύματος.",
-        "description": ""
-    },
     "nsfwSwitchToggleText": {
         "message": "nsfw filter",
         "description": ""
@@ -1461,10 +1413,6 @@
     },
     "commentToolsStrikeKeyTitle": {
         "message": "Πλήκτρο Διαγράμμισης",
-        "description": ""
-    },
-    "subredditManagerLinkMyRandomTitle": {
-        "message": "Link My Random",
         "description": ""
     },
     "multiredditNavbarHoverDelayDesc": {
@@ -1863,10 +1811,6 @@
         "message": "Έμβλημα",
         "description": ""
     },
-    "messageMenuUseQuickMessageTitle": {
-        "message": "Χρήση Γρήγορου Μηνύματος",
-        "description": ""
-    },
     "selectedEntrySelectLastThingOnLoadTitle": {
         "message": "Select Last Thing On Load",
         "description": ""
@@ -2059,10 +2003,6 @@
         "message": "/hot",
         "description": ""
     },
-    "quickMessageHandleContentLinksDesc": {
-        "message": "Άνοιγμα του διαλόγου γρήγορου μηνύματος όταν γίνεται κλικ σε συνδέσμους reddit.com/message/compose στα σχόλια, selftext ή σελίδες wiki.",
-        "description": ""
-    },
     "orangeredUpdateCurrentTabDesc": {
         "message": "Ενημέρωση των κουμπιών των μηνυμάτων στην τρέχουσα καρτέλα όταν ο RES ελέγχει για πορτοκαλοκόκκινα.",
         "description": ""
@@ -2173,10 +2113,6 @@
     },
     "styleTweaksHighlightEditedTimeDesc": {
         "message": "Make edited timestamps bold (e.g. \"last edited 50 minutes ago\").",
-        "description": ""
-    },
-    "noPartDesc": {
-        "message": "Helps discourage brigading and helps you avoid getting banned, by warning against voting or commenting when following \"No Participation\" (np) links, and by providing options to prevent you from accidentally participating.\n\n[Find out more about \"No Participation\".](/r/NoParticipation/wiki/intro)",
         "description": ""
     },
     "keyboardNavProfileViewTitle": {
@@ -2611,10 +2547,6 @@
         "message": "Show \"SAVED\" link in subreddit manager.",
         "description": ""
     },
-    "noPartEvenIfSubscriberDesc": {
-        "message": "Ενεργοποίηση της λειτουργίας Μη Συμμετοχής σε υποreddit στα οποία έχετε κάνει συνδρομή ",
-        "description": ""
-    },
     "commentToolsQuoteKeyDesc": {
         "message": "Συντόμευση πλήκτρων για να προστεθεί αναφορά κειμένου.",
         "description": ""
@@ -2633,10 +2565,6 @@
     },
     "imgurPreferResAlbumsTitle": {
         "message": "Prefer RES Albums",
-        "description": ""
-    },
-    "userInfoUseQuickMessageTitle": {
-        "message": "Use Quick Message",
         "description": ""
     },
     "tableToolsSortTitle": {
@@ -2867,10 +2795,6 @@
         "message": "Μετακίνηση νήματος προς τα επάνω",
         "description": ""
     },
-    "quickMessageHandleContentLinksTitle": {
-        "message": "Handle Content Links",
-        "description": ""
-    },
     "styleTweaksPostTitleCapitalizationTitle": {
         "message": "Post Title Capitalization",
         "description": ""
@@ -3093,10 +3017,6 @@
     },
     "showKarmaUseCommasDesc": {
         "message": "Use commas for large karma numbers.",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsTitle": {
-        "message": "Απενεργοποίηση Κουμπιών Ψήφων",
         "description": ""
     },
     "commentToolsLinkKeyDesc": {
@@ -3679,10 +3599,6 @@
         "message": "First Comment Color",
         "description": ""
     },
-    "quickMessageDefaultSubjectTitle": {
-        "message": "Default Subject",
-        "description": ""
-    },
     "betteRedditFixHideLinksDesc": {
         "message": "Αλλάζει τις συνδέσεις \"κρύψε\" (\"hide\") να φαίνονται ως \"κρύψε\" και \"εμφάνισε\" ανάλογα με την κατάσταση εμφάνισής τους.",
         "description": ""
@@ -3931,10 +3847,6 @@
         "message": "Show Full Link Flair",
         "description": ""
     },
-    "quickMessageOpenQuickMessageTitle": {
-        "message": "Open Quick Message",
-        "description": ""
-    },
     "pageNavToTopTitle": {
         "message": "Στην Κορυφή",
         "description": ""
@@ -4027,10 +3939,6 @@
         "message": "Γραμμή εντολών για την περιήγηση στο reddit, εναλλαγή ρυθμίσεων του RES και αποσφαλμάτωση του RES.",
         "description": ""
     },
-    "quickMessageHandleSideLinksDesc": {
-        "message": "Άνοιγμα του διαλόγου γρήγορου μηνύματος όταν γίνεται κλικ σε συνδέσμους reddit.com/message/compose στην πλευρική μπάρα (π.χ. \"μήνυμα προς διαχειριστές\")",
-        "description": ""
-    },
     "keyboardNavPreviousGalleryImageDesc": {
         "message": "Δες την προηγούμενη εικόνα στην ενσωματωμένη συλλογή.",
         "description": ""
@@ -4071,10 +3979,6 @@
         "message": "Προβάλλει την ημερομηνία στην τοπική ώρα όταν το ποντίκι αιωρείται πάνω από μια σχετική ημερομηνία.",
         "description": ""
     },
-    "noPartEscapeNPTitle": {
-        "message": "Αποφυγή Μη Συμμετοχής",
-        "description": ""
-    },
     "redditUserInfoDesc": {
         "message": "Reddits new native hover tooltip for users.",
         "description": ""
@@ -4085,10 +3989,6 @@
     },
     "searchHelperDefaultSearchTabDesc": {
         "message": "Η καρτέλα που θα αναπτύσσεται όποτε πραγματοποιείται αναζήτηση.",
-        "description": ""
-    },
-    "userInfoGildCommentsDesc": {
-        "message": "When clicking the \"give gold\" button on the user hover info on a comment, give gold to the comment.",
         "description": ""
     },
     "backupAndRestoreProvidersFile": {
@@ -4241,10 +4141,6 @@
     },
     "betteRedditCommentCollapseInInboxDesc": {
         "message": "Δείχνει το [-] πλήκτρο σύμπτυξης στα εισερχόμενα.",
-        "description": ""
-    },
-    "noPartEvenIfSubscriberTitle": {
-        "message": "Ακόμα και αν έχει γίνει Συνδρομή",
         "description": ""
     },
     "menuGearIconClickActionToggleMenu": {
@@ -4679,10 +4575,6 @@
         "message": "Προσθέτει βελτιώσεις αναγνωσιμότητας στα σχόλια.",
         "description": ""
     },
-    "keyboardNavRandomDesc": {
-        "message": "Πήγαινε σε ένα τυχαίο υποreddit.",
-        "description": ""
-    },
     "voteEnhancementsInterpolateScoreColorDesc": {
         "message": "Smoothly blend link and comment score colors when the score is between two thresholds.",
         "description": ""
@@ -4771,10 +4663,6 @@
         "message": "Ειδοποιήσεις RES",
         "description": ""
     },
-    "subredditManagerLinkMyRandomDesc": {
-        "message": "Show \"MYRANDOM\" link in subreddit manager (reddit gold only).",
-        "description": ""
-    },
     "userInfoHighlightButtonTitle": {
         "message": "Highlight Button",
         "description": ""
@@ -4785,10 +4673,6 @@
     },
     "backupAndRestoreFoundBackup": {
         "message": "Found new automatic backup from $1.",
-        "description": ""
-    },
-    "subredditManagerLinkRandNSFWDesc": {
-        "message": "Show \"RANDNSFW\" link in subreddit manager.",
         "description": ""
     },
     "styleTweaksSubredditStyleCheckboxTitle": {
@@ -4853,10 +4737,6 @@
     },
     "nerShowServerInfoDesc": {
         "message": "Εμφάνιση του διακομιστή π / λεπτομέρειες αποσφαλμάτωσης δίπλα από τα αιωρούμενα εργαλεία Ατελείωτου Ρέντιτ.",
-        "description": ""
-    },
-    "noPartDisableCommentTextareaTitle": {
-        "message": "Απενεργοποίηση του Πλαισίου Συγγραφής Σχολίων",
         "description": ""
     },
     "tableToolsSortDesc": {
@@ -5031,10 +4911,6 @@
         "message": "Παρακολούθηση του αριθμού των σχολίων σε αναρτήσεις που έχεις επισκεφθεί ενώ βρισκόσασταν σε ανώνυμη/ιδιωτική περιήγηση.",
         "description": ""
     },
-    "subredditManagerLinkRandomTitle": {
-        "message": "Link Random",
-        "description": ""
-    },
     "accountSwitcherAccountSwitchError": {
         "message": "Could not switch accounts. Reddit may be under heavy load. Please try again in a few moments.",
         "description": ""
@@ -5065,10 +4941,6 @@
     },
     "RESTipsNewFeatureTipsTitle": {
         "message": "New Feature Tips",
-        "description": ""
-    },
-    "noPartDisableVoteButtonsDesc": {
-        "message": "Γίνεται απόκρυψη των κουμπιών ψήφων. Αν έχετε ήδη επισκεφθεί τη σελίδα και έχετε ψηφίσει, οι προηγούμενες ψήφοι σας θα είναι ακόμα ορατές.",
         "description": ""
     },
     "commentStyleContinuityDesc": {
@@ -5233,14 +5105,6 @@
     },
     "modhelperDesc": {
         "message": "Βοηθάει τους συντονιστές με συμβουλές και κόλπα για καλή συνεργασία με το RES.",
-        "description": ""
-    },
-    "quickMessageName": {
-        "message": "Γρήγορο Μήνυμα",
-        "description": ""
-    },
-    "noPartEscapeNPDesc": {
-        "message": "Αφαίρεση της λειτουργίας Μη Συμμετοχής όταν φεύγετε από μία σελίδα Μη Συμμετοχής",
         "description": ""
     },
     "penaltyBoxSuspendFeaturesUndoButton": {
@@ -5435,16 +5299,8 @@
         "message": "Hide New Mod Mail",
         "description": ""
     },
-    "userInfoUseQuickMessageDesc": {
-        "message": "Open the quick message dialog when clicking on the \"send message\" button in hover info, instead of going straight to reddit's message page.",
-        "description": ""
-    },
     "commentToolsCtrolEnterSubmitsPostsTitle": {
         "message": "Το Ctrl+Enter Καταχωρεί Αναρτήσεις",
-        "description": ""
-    },
-    "userInfoGildCommentsTitle": {
-        "message": "Gild Comments",
         "description": ""
     },
     "subredditInfoHoverDelayTitle": {
@@ -5635,14 +5491,6 @@
         "message": "Link Friends",
         "description": ""
     },
-    "quickMessageSendAsDesc": {
-        "message": "Ο προεπιλεγμένος χρήστης ή υποreddit που επιλέγεται όταν δεν έχει καθοριστεί το πεδίο \"από\".\nΕπαναφορά προς τον παρόντα χρήστη αν η επιλογή δεν μπορεί να χρησιμοποιηθεί (π.χ. όταν δεν είστε ο διαχειριστής του συγκεκριμένου υποreddit ).",
-        "description": ""
-    },
-    "userInfoGiftRedditGold": {
-        "message": "Δώρισε Χρυσό του Reddit",
-        "description": ""
-    },
     "troubleshooterDesc": {
         "message": "Resolve common problems and clean/clear unwanted settings data.\n\nYour first line of defence against browser crashes/updates, or potential issues with RES, is a frequent backup.\n\nSee [here](/r/Enhancement/wiki/backing_up_res_settings) for details on backing up your RES settings.",
         "description": ""
@@ -5789,10 +5637,6 @@
     },
     "keyboardNavInboxTitle": {
         "message": "Εισερχόμενα",
-        "description": ""
-    },
-    "quickMessageLinkToCurrentPageTitle": {
-        "message": "Link To Current Page",
         "description": ""
     },
     "userInfoUnhighlight": {

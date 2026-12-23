@@ -4,7 +4,7 @@
 > It is **not affiliated with, endorsed by, or supported by** the maintainers or contributors of Reddit Enhancement Suite ("RES"), Reddit, Inc., or Apple Inc.
 > Please do not report problems with this fork to the upstream project, its subreddits, or its Discord server. Use the issues of this repository instead.
 
-This project is a Safari web extension for **macOS 27 / Safari 27** for use on **old.reddit.com**. It is a port of the open-source code of [Reddit Enhancement Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) (upstream version 5.24.11, commit `4defffc1`), which has no Safari build. In line with the upstream maintainer's request, this fork uses a different name, and **no prebuilt binaries are distributed**; you build it yourself.
+This project is a Safari web extension for **macOS 27 / Safari 27** for use on **old.reddit.com**. It is a port of the open-source code of [Reddit Enhancement Suite](https://github.com/honestbleeps/Reddit-Enhancement-Suite) (upstream version 5.26.3, commit `66fa21ed`), which has no Safari build. In line with the upstream maintainer's request, this fork uses a different name, and **no prebuilt binaries are distributed**; you build it yourself.
 
 ## What is different from upstream
 
@@ -32,7 +32,7 @@ Things you should know:
 
 ## Building
 
-Requirements: macOS 27, Xcode 27, Node.js 22, [yarn](https://yarnpkg.com/), an Apple developer team (a free personal team works for local use).
+Requirements: macOS 27, Xcode 27, Node.js 26, Yarn 4 via [Corepack](https://github.com/nodejs/corepack) (`npm install -g corepack && corepack enable`), an Apple developer team (a free personal team works for local use).
 
 ```sh
 yarn
@@ -46,7 +46,7 @@ Then enable the extension in Safari Settings → Extensions. See [DEPLOY.md](/DE
 
 This section is a voluntary transparency statement. It is made in the spirit of the transparency goals of the EU AI Act (Regulation (EU) 2024/1689, cf. Art. 50). It does not claim that any obligation of that regulation applies to this project, nor legal conformity.
 
-- **AI-assisted parts:** The changes that make up this fork (Safari build target and manifest, Xcode project and container app, Safari-specific adaptations in `lib/`, `DEPLOY.md` section, and this README and other fork-specific documentation) were written by an AI coding assistant, [Claude Code](https://www.anthropic.com/claude-code) by Anthropic (model Claude Sonnet 5.5), working on the instructions of the repository owner ([@m0420](https://github.com/m0420)).
+- **AI-assisted parts:** The changes that make up this fork (Safari build target and manifest, Xcode project and container app, Safari-specific adaptations in `lib/`, `DEPLOY.md` section, and this README and other fork-specific documentation) were written by an AI coding assistant, [Claude Code](https://www.anthropic.com/claude-code) by Anthropic (models Claude Sonnet 5.5, Sonnet 5.6 and Haiku 5.5), working on the instructions of the repository owner ([@m0420](https://github.com/m0420)).
 - **Human involvement:** The repository owner directed the work, ran the resulting builds, and tested them by hand in Safari as listed under "Status and limitations". Not every code path was reviewed or tested.
 - **Not AI-generated:** The remaining code is the upstream project's code, written by its contributors before this fork. This fork does not know whether upstream contributors used AI tools.
 - **No AI in the product:** The extension contains no AI model, does not send data to AI services, and adds no data collection beyond upstream's.
