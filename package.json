@@ -32,7 +32,7 @@
     "integration": "yarn build --browsers chrome,firefox && yarn integration-only",
     "integration-only": "nightwatch --env",
     "build-for-safari": "yarn build --browsers safari",
-    "build-safari-app": "yarn build-for-safari && xcodebuild -project safari/RES.xcodeproj -scheme RES -configuration Release -derivedDataPath dist/safari-app CODE_SIGN_IDENTITY='Apple Development' DEVELOPMENT_TEAM=${RES_SAFARI_TEAM:?Set RES_SAFARI_TEAM to your Apple developer team ID} MARKETING_VERSION=$npm_package_version build"
+    "build-safari-app": "yarn build-for-safari && xcodebuild -project safari/RES.xcodeproj -scheme RES -configuration Release -derivedDataPath dist/safari-app CODE_SIGN_IDENTITY='Apple Development' DEVELOPMENT_TEAM=$RES_SAFARI_TEAM MARKETING_VERSION=$npm_package_version build"
   },
   "browserslist": [
     "chrome 138",
