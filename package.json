@@ -81,7 +81,7 @@
     "postcss": "8.5.32",
     "rimraf": "6.1.4",
     "stylelint": "18.0.0",
-    "stylelint-config-recommended": "19.0.0",
+    "stylelint-config-recommended": "19.1.0",
     "stylelint-config-sass-guidelines": "13.0.0",
     "stylelint-config-standard": "41.0.0",
     "stylelint-config-standard-scss": "17.0.0",
