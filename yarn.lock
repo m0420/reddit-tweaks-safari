@@ -2724,12 +2724,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-bin@npm:0.339.0":
-  version: 0.339.0
-  resolution: "flow-bin@npm:0.339.0"
+"flow-bin@npm:0.349.0":
+  version: 0.349.0
+  resolution: "flow-bin@npm:0.349.0"
   bin:
     flow: cli.js
-  checksum: 10c0/b2c366d9514bacc42a0192925c5419dee7f25fac188b15079cc9d6e171d9bcfb5f85b462fe790aadac3fc286a001ab32583f701f9c6b47fe7f3f891bbd05321c
+  checksum: 10c0/0675af108cfce671ab9fe59ee49836ef8f15fdb44bf4ae8916b84f9a2fa879da2628fc11cdaf87734c2c61a01a329966a4a46487dfaf5f892ee520f71a0b5222
   languageName: node
   linkType: hard
 
@@ -4115,7 +4115,7 @@ __metadata:
     eslint-plugin-you-dont-need-lodash-underscore: "npm:6.14.0"
     fast-levenshtein: "npm:3.0.0"
     favico.js: "npm:0.3.10"
-    flow-bin: "npm:0.339.0"
+    flow-bin: "npm:0.349.0"
     flow-remove-types: "npm:2.339.0"
     globals: "npm:17.14.0"
     hermes-eslint: "npm:0.37.0"
